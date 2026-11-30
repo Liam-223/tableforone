@@ -592,6 +592,13 @@ details[open]:not([data-expanded="false"]) > summary .disclosure-plus {
   padding: 8px 0 60px;
 }
 
+.tools-wip {
+  grid-column: 1 / -1;
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+}
+
 .tool-item a {
   display: flex;
   justify-content: space-between;

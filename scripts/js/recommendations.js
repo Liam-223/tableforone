@@ -1,18 +1,19 @@
 (() => {
   const app = window.TableForOne ??= {};
 
-  const recommendations = [
-    { name: 'Godot Engine', desc: 'My preferred tool for making games. A free, open-source engine for 2D and 3D projects.', link: 'https://godotengine.org/' },
-    { name: 'Proton VPN', desc: 'A VPN I like, alongside the other Proton services.', link: 'https://protonvpn.com/', referral: 'https://pr.tn/ref/HN0M66BR' },
-    { name: 'Cavalry', desc: 'A tool for motion graphics, animation, and visual stuff.', link: 'https://cavalry.studio/' },
-    { name: 'Cosmos', desc: 'My alternative to Pinterest.', link: 'https://cosmos.so/' },
-    { name: 'Synfig Studio', desc: 'Free, open-source 2D animation software.', link: 'https://www.synfig.org/' },
-  ];
+  const recommendations = [];
 
   function renderRecommendations() {
     const toolsRoot = document.getElementById('tools-root');
     if (!toolsRoot) return;
     toolsRoot.replaceChildren();
+    if (recommendations.length === 0) {
+      const wip = document.createElement('p');
+      wip.className = 'tools-wip';
+      wip.textContent = 'WIP';
+      toolsRoot.appendChild(wip);
+      return;
+    }
     recommendations.forEach(tool => {
       const article = document.createElement('article');
       article.className = 'tool-item';
