@@ -6,7 +6,7 @@
   --line: #2b2b32;
   --accent: #b499dd;
   --surface: #1c1c22;
-  --display: 'Anton', Impact, 'Arial Narrow', sans-serif;
+  --display: 'Anton', sans-serif;
   --header-height: 94px;
   --header-compact-scale: .638;
   --header-compact-offset: -17px;
@@ -61,7 +61,7 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: Inter, 'Segoe UI', sans-serif;
+  font-family: Inter, sans-serif;
   transition: background-color .4s ease, color .4s ease;
 }
 
