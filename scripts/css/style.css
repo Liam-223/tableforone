@@ -375,6 +375,11 @@ h1 > span {
   transition: transform .5s cubic-bezier(.2,.8,.2,1);
 }
 
+.project-image.game-image {
+  aspect-ratio: 1024 / 500;
+  object-fit: fill;
+}
+
 .artfight-logo {
   width: 140px;
   height: 140px;
