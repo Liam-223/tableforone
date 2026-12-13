@@ -106,6 +106,7 @@
 
     const trackList = document.createElement('details');
     trackList.className = 'track-list';
+    trackList.dataset.disclosureKey = `tracklist-${album.folder}`;
     const summary = document.createElement('summary');
     summary.textContent = `Tracklist · ${album.tracks.length} tracks`;
     trackList.appendChild(summary);
