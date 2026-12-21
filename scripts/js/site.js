@@ -5,6 +5,5 @@
   app.renderRecommendations();
   app.initDisclosures();
   app.initNavigation();
-  app.initChair();
   app.initMotion();
 })();

@@ -42,14 +42,13 @@
         { clipPath: 'inset(0 0 0 0)' }
       ], 'cubic-bezier(.65,0,.35,1)');
     });
-    animateElement(document.querySelector('.chair-button'), 430, [
-      { opacity: 0, transform: 'translateY(34px) rotate(-8deg) scale(.9)' },
-      { opacity: 1, transform: 'translateY(0) rotate(0) scale(1)' }
-    ]);
-    animateElement(document.querySelector('.table-button'), 560, [
-      { opacity: 0, transform: 'translateY(26px) scale(.92)' },
-      { opacity: 1, transform: 'translateY(0) scale(1)' }
-    ]);
+    document.querySelectorAll('.hero-logo').forEach((logo) => {
+      if (!logo.getClientRects().length) return;
+      animateElement(logo, 430, [
+        { opacity: 0, transform: 'translateY(26px) scale(.92)' },
+        { opacity: 1, transform: 'translateY(0) scale(1)' }
+      ]);
+    });
     if ('IntersectionObserver' in window) {
       const observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
