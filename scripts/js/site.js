@@ -1,5 +1,6 @@
 (() => {
   const app = window.TableForOne;
+  app.initHeroLogo();
   app.initMotion();
   app.initTheme();
   app.renderAlbums();

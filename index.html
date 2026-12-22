@@ -13,6 +13,10 @@
   <meta property="og:type" content="website">
   <title>TableForOne</title>
   <link rel="icon" type="image/webp" href="assets/! logo/! LOGO/TFO/LOGO/tfoLogoDark.webp">
+  <link rel="preload" as="image" href="assets/! logo/! LOGO/TFO/LOGO/tfoLogoWhite-small.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/! logo/! LOGO/TFO/LOGO/tfoLogoDark-small.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/! logo/! LOGO/TFA/LOGO/tfaLogoWhite-small.webp" fetchpriority="high">
+  <link rel="preload" as="image" href="assets/! logo/! LOGO/TFA/LOGO/tfaLogoDark-small.webp" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -24,15 +28,15 @@
     document.documentElement.classList.add('motion-stuff');
     setTimeout(() => document.documentElement.classList.remove('motion-stuff'), 2000);
   </script>
-  <link rel="stylesheet" href="scripts/css/style.css">
+  <link rel="stylesheet" href="scripts/css/style.css?v=20261222-2">
   <link rel="stylesheet" href="scripts/css/support-widget.css">
-  <script src="scripts/js/motion.js" defer></script>
+  <script src="scripts/js/motion.js?v=20261222-2" defer></script>
   <script src="scripts/js/theme.js" defer></script>
   <script src="scripts/js/creations/albums.js" defer></script>
   <script src="scripts/js/recommendations.js" defer></script>
   <script src="scripts/js/disclosures.js" defer></script>
   <script src="scripts/js/navigation.js" defer></script>
-  <script src="scripts/js/site.js" defer></script>
+  <script src="scripts/js/site.js?v=20261222-2" defer></script>
   <script src="scripts/js/support-widget.js" defer></script>
 </head>
 <body>
@@ -50,11 +54,20 @@
   </div>
   <main>
     <section id="home" class="hero" aria-labelledby="hero-title">
-      <h1 id="hero-title"><span class="title-line"><span>Table for</span></span><span class="title-line"><span>one<span class="title-period">.</span></span></span></h1>
+      <h1 id="hero-title" data-brand="tfo">
+        <span class="title-line"><span>Table for</span></span>
+        <span class="title-line title-brand-line">
+          <span class="title-brand-single"><span id="hero-word-text">one</span><span id="hero-word-period" class="title-period">.</span></span>
+        </span>
+      </h1>
       <div class="hero-scene">
         <div class="scene-art" aria-label="TableForOne logo">
-          <img src="assets/! logo/! LOGO/TFO/LOGO/tfoLogoWhite.webp" alt="TableForOne logo" class="hero-logo hero-logo-white" width="2903" height="3000" decoding="async">
-          <img src="assets/! logo/! LOGO/TFO/LOGO/tfoLogoDark.webp" alt="TableForOne logo" class="hero-logo hero-logo-dark" width="2903" height="3000" decoding="async">
+          <button type="button" class="hero-logo-button" data-logo="tfo" aria-label="Switch to TableForAll logo">
+            <img src="assets/! logo/! LOGO/TFO/LOGO/tfoLogoWhite-small.webp" alt="" class="hero-logo" data-brand="tfo" data-tone="white" width="968" height="1000" decoding="sync" fetchpriority="high">
+            <img src="assets/! logo/! LOGO/TFO/LOGO/tfoLogoDark-small.webp" alt="" class="hero-logo" data-brand="tfo" data-tone="dark" width="968" height="1000" decoding="sync" fetchpriority="high">
+            <img src="assets/! logo/! LOGO/TFA/LOGO/tfaLogoWhite-small.webp" alt="" class="hero-logo" data-brand="tfa" data-tone="white" width="850" height="999" decoding="sync" fetchpriority="high">
+            <img src="assets/! logo/! LOGO/TFA/LOGO/tfaLogoDark-small.webp" alt="" class="hero-logo" data-brand="tfa" data-tone="dark" width="850" height="999" decoding="sync" fetchpriority="high">
+          </button>
         </div>
       </div>
     </section>
