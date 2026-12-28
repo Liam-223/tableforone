@@ -1,16 +1,29 @@
 .support-bubble-wrap {
   position: fixed;
   left: 18px;
-  bottom: max(18px, env(safe-area-inset-bottom, 0px));
+  bottom: max(12px, env(safe-area-inset-bottom, 0px));
   z-index: 9999;
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  pointer-events: none;
+  transition: opacity .2s ease, visibility 0s .2s, transform .25s ease;
+}
+
+.support-bubble-wrap.is-visible {
+  opacity: .82;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+  transition-delay: 0s;
 }
 
 .support-bubble {
   position: relative;
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -41,8 +54,8 @@
 }
 
 .support-bubble-icon {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   display: block;
 }
 
