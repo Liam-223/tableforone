@@ -22,7 +22,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <!-- apply the saved theme before -->
   <script>
-    try { document.documentElement.dataset.theme = localStorage.getItem('tablefor.one.theme.v2') === 'light' ? 'light' : 'dark'; } catch {}
+    try {
+      const savedTheme = localStorage.getItem('tablefor.one.theme.v2');
+      const preferredTheme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.dataset.theme = savedTheme === 'light' || savedTheme === 'dark'
+        ? savedTheme
+        : preferredTheme;
+    } catch {
+      document.documentElement.dataset.theme = matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    }
   </script>
   <script>
     document.documentElement.classList.add('motion-stuff');
