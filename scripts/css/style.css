@@ -610,29 +610,64 @@ details[open]:not([data-expanded="false"]) > summary .disclosure-plus {
   padding: 8px 0 60px;
 }
 
+.tool-item {
+  grid-column: 1 / -1;
+  max-width: 420px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.tool-item > a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+}
+
+.tool-item > a:hover {
+  color: var(--accent);
+}
+
+.tool-icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--accent);
+}
+
+.tool-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.tool-item > a span:last-child {
+  margin-left: auto;
+  color: var(--muted);
+  transition: transform 180ms ease;
+}
+
+.tool-item > a:hover span:last-child {
+  color: var(--text);
+  transform: translate(2px, -2px);
+}
+
+.tool-item p {
+  max-width: 420px;
+  margin: 7px 0 0 42px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
 .tools-wip {
   grid-column: 1 / -1;
   color: var(--muted);
   font-size: 12px;
   margin: 0;
-}
-
-.tool-item a {
-  display: flex;
-  justify-content: space-between;
-  gap: 15px;
-  font-size: 14px;
-}
-
-.tool-item a:hover {
-  color: var(--accent);
-}
-
-.tool-item p {
-  font-size: 12px;
-  line-height: 1.7;
-  color: var(--muted);
-  margin-top: 12px;
 }
 
 .tool-item .referral {
